@@ -1,0 +1,151 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background: url(images/blue\ background.jpeg);
+    color: black;
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    background: black;
+    padding: 20px;
+    justify-content: space-between;
+}
+.logo{
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 800;
+}
+.nav-menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+.nav-links{
+    display: flex;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+.nav-links:hover{
+    color: blueviolet;
+}
+.btn{
+    display: flex;
+    padding: 10px 30px;
+    color: #fff;
+    border: 1px solid #fff;
+    text-decoration: none;
+    border-radius: 20px;
+}
+.hamburger{
+    display: none;
+    cursor: pointer;
+}
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background: white;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+@media(max-width:768px){
+    .hamburger{
+        display: block;
+    }
+    .hamburger.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-chid(1){
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    .nav-menu{
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: black;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+
+
+    }
+    .nav-item{
+        margin: 16px 0;
+    }
+    .nav-menu.active{
+        left: 0;
+    }
+
+}
+.hero{
+    margin-top: 12%;
+    margin-left: 20px;
+}
+.hero h1{
+    font-size: 3rem;
+    color: #fff;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+.hero h1 span{
+    color: #ff960b;
+}
+.hero p{
+    font-size: 20px;
+    line-height: 22px;
+    color: #fff;
+}
+.hero .top{
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 20px;
+    color: #fff;
+    background: #ff960b;
+    border-radius: 30px;
+    padding: 15px 30px;
+}
+.coin-list{
+    position: absolute;
+    right: 10%;
+    bottom: 50px;
+    display: flex;
+    align-items: center;
+
+}
+.coin{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color:#ff960b ;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    padding: 20px 30px;
+    margin: 0 15px;
+    
+}
+.coin img{
+    width: 40px;
+    margin-right: 10px;
+    justify-content: center;
+
+}
+.coin h3{
+    color: #fff;
+    margin-bottom: 5px;
+}
+
